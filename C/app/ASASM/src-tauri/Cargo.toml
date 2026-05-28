@@ -1,0 +1,20 @@
+[package]
+name = "asa-server-manager"
+version = "0.1.0"
+description = "ASA Server Manager (prototype)"
+authors = ["you"]
+edition = "2021"
+
+[lib]
+name = "asa_server_manager"
+crate-type = ["cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = "=2.6.2"
+
+[dependencies]
+tauri = { version = "=2.11.2" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+
